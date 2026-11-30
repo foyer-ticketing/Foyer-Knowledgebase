@@ -37,7 +37,7 @@ Orders must be tagged **foyer order** to appear on the timeslot page. Set this u
 
 6. Add your **ticket types** as product **variants** of your new product. For example, you might create variants for Adults, Under 18s, and Concession tickets.
 
-See Shopify’s guide on[**Variants** (https://help.shopify.com/en/manual/products/variants).
+See Shopify’s guide on[**Variants**] (https://help.shopify.com/en/manual/products/variants).
 ::::
 
 ![Screenshot of the Variants block](../../assets/variants.png)
