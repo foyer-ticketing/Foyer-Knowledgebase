@@ -2,7 +2,7 @@
 title: Setting up in Foyer
 description: Configure your product in Foyer
 sidebar:
-  order: 6
+  order: 70
 ---
 ## Part 2: Configure your product in Foyer
 
