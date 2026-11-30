@@ -1,7 +1,7 @@
 ---
 title: "Event type: Creating a recurring event"
 sidebar:
-  order: 7
+  order: 75
 ---
 In this example, you are setting up General Admission so you should select the **Recurring event** type. If your general admission never reaches capacity leave the **maximum capacity** setting blank.
 
