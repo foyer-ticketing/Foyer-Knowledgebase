@@ -32,7 +32,7 @@ Type the **foyer-ticket** and **foyer-single-event** tags in manually on your fi
 :::
 
 :::note
-Orders must be tagged **Foyer Order** to appear on the timeslot page. Set this up in Shopify Flow: New order Tag is equal to **foyer-ticket** &gt; Add order tag **Foyer Order**.
+Orders must be tagged **Foyer Order** to appear on the timeslot page. Set this up in Shopify Flow: New order Tag → **foyer-ticket** → Add order tag **Foyer Order**.
 :::
 
 6. Add your **ticket types** as product **variants** of your new product. For example, you might create variants for Adults, Under 18s, and Concession tickets.
