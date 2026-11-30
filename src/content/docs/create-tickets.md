@@ -43,14 +43,15 @@ See Shopify’s guide on [**Adding and updating products**](https://help.shopify
 
 <br>
 
-:::note  
-When creating your first Foyer product, the **foyer-ticket** and **foyer-single-event** tags need to be created by typing them in. Once created on the first product, they will be saved and available as frequently used fields for all subsequent Foyer products. They will automatically associate the product with the Foyer app.   
+:::note
+Type the **foyer-ticket** and **foyer-single-event** tags in manually on your first Foyer product. Shopify will remember them for next time.
 :::
 
 <br>
 
-Must tag the orders Foyer Order for them to appear in the timeslot page using Shopify Flow: New order &gt; tag is equal to foyer-ticket &gt; Add foyer order tag
-
+:::note
+Orders must be tagged **Foyer Order** to appear on the timeslot page. Set this up in Shopify Flow: New order &gt Tag is equal to **foyer-ticket** > Add order tag **Foyer Order**.
+:::
 <br>
 
 6. Add your **ticket types** as product **variants** of your new product. For example, you might create variants for Adults, Under 18s, and Concession tickets.
