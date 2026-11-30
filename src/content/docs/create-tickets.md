@@ -10,7 +10,7 @@ Before configuring your event type and timeslots in Foyer, you’ll need to crea
 
 Once created, the product will become available in the Foyer app, where you can select it, configure the event type, and set your available timeslots.
 
-:::steps
+::::steps
 
 1. In Shopify select **Products** from the side menu then click **Add product**.
 
@@ -36,7 +36,7 @@ Orders must be tagged **Foyer Order** to appear on the timeslot page. Set this u
 :::
 
 6. Add your **ticket types** as product **variants** of your new product. For example, you might create variants for Adults, Under 18s, and Concession tickets.
-:::
+::::
 
 See Shopify’s guide on [**Variants**](https://help.shopify.com/en/manual/products/variants).
 
