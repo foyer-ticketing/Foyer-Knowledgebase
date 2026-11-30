@@ -53,7 +53,7 @@ Must tag the orders Foyer Order for them to appear in the timeslot page using Sh
 
 <br>
 
-5.Add your **ticket types** as product **variants** of your new product. For example, you might create variants for Adults, Under 18s, and Concession tickets.
+6. Add your **ticket types** as product **variants** of your new product. For example, you might create variants for Adults, Under 18s, and Concession tickets.
 :::
 <br>
 
