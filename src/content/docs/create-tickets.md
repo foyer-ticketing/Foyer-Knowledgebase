@@ -39,6 +39,5 @@ Orders must be tagged **foyer order** to appear on the timeslot page. Set this u
 
 See Shopify's guide on [**Variants**](https://help.shopify.com/en/manual/products/variants).
 
-::::
-
 ![Screenshot of the Variants block](../../assets/variants.png)
+::::
