@@ -1,7 +1,7 @@
 ---
 title: "Ticket Metafields: Gift Aid"
 sidebar:
-  order: 6
+  order: 25
 ---
 You can also set **Gift Aid eligibility** using the Variant Metafield block. Once you have created your ticket variants, select the relevant ticket, navigate to the **Foyer - Giftaidable** field, and enable Gift Aid for **eligible** ticket variants by selecting **true**. Select **false** for ticket variants that are **not eligible** for Gift Aid.
 <br>
