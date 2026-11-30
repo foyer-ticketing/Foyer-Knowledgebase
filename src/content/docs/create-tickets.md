@@ -2,7 +2,7 @@
 title: Create tickets
 description: Creating Foyer tickets in Shopify
 sidebar:
-  order: 3
+  order: 10
 ---
 ## Part 1: Create your ticket product in Shopify
 
