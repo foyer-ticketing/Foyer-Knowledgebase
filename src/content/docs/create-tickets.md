@@ -45,6 +45,8 @@ When creating your first Foyer product, the **foyer-ticket** and **foyer-single-
 
 Must tag the orders Foyer Order for them to appear in the timeslot page using Shopify Flow: New order &gt; tag is equal to foyer-ticket &gt; Add foyer order tag
 
+<br>
+
 - Add your **ticket types** as product **variants** of your new product. For example, you might create variants for Adults, Under 18s, and Concession tickets.
 
 <br>
