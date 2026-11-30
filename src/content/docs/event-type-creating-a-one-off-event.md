@@ -1,7 +1,7 @@
 ---
 title: "Event type: Creating a one-off event"
 sidebar:
-  order: 8
+  order: 80
 ---
 - For one-off events follow the same steps to add the product as you would for recurring events.
 - In addition to the  **foyer-ticket** tag, add the **foyer-single-event** tag.
