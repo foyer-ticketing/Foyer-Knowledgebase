@@ -14,7 +14,7 @@ Before configuring your event type and timeslots in Foyer, you’ll need to crea
 
 :::steps
 
-1.In Shopify select **Products** from the side menu then click **Add product**.
+1. In Shopify select **Products** from the side menu then click **Add product**.
 
 <br>
 
@@ -22,7 +22,7 @@ See Shopify’s guide on [**Adding and updating products**](https://help.shopify
 
 <br>
 
-2.Set your **Theme template** to **foyer-product**
+2. Set your **Theme template** to **foyer-product**
 
 <br>
 
@@ -30,7 +30,7 @@ See Shopify’s guide on [**Adding and updating products**](https://help.shopify
 
 <br>
 
-3.Tag your new product with **foyer-ticket**
+3. Tag your new product with **foyer-ticket**
 
 <br>
 
@@ -38,8 +38,8 @@ See Shopify’s guide on [**Adding and updating products**](https://help.shopify
 
 <br>
 
-4.The **Foyer Order** tag must then be added to the order for it to be recognised as a Foyer ticket order and appear on the Timeslot page in the app.
-5.The **Foyer Order** tag can be added to orders manually, or automatically using Shopify Flow.
+4. The **Foyer Order** tag must then be added to the order for it to be recognised as a Foyer ticket order and appear on the Timeslot page in the app.
+5. The **Foyer Order** tag can be added to orders manually, or automatically using Shopify Flow.
 
 <br>
 
