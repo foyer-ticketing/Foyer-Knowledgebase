@@ -1,11 +1,8 @@
 ---
 title: Inventory and shipping
-description: |+
-  
-
-
+description: "\n\n\n"
 sidebar:
-  order: 4
+  order: 10
 ---
 In the **Inventory block**, toggle to **Inventory not tracked**.
 
