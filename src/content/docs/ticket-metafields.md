@@ -1,7 +1,7 @@
 ---
 title: Ticket (Variant) Metafields
 sidebar:
-  order: 4
+  order: 15
 ---
 Once you have created your ticket variants, you can add further detail to each variant in the Metafields block.   
 
