@@ -14,7 +14,7 @@ import { LinkCard } from '@astrojs/starlight/components';
 
 <LinkCard
   title="Create your tickets"
-  href="/create-tickets.md"
+  href="/create-tickets"
   description="Learn how to create your ticket types"
 />
 
