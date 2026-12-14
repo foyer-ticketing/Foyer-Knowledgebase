@@ -2,7 +2,7 @@
 title: General Setup
 description: Setting up general admission events in Foyer
 sidebar:
-  order: 1
+  order: 2
 ---
 ## Set up a product template with the Foyer ticket selector
 
