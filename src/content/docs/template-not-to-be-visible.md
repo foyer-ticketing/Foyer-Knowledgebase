@@ -8,15 +8,7 @@ sidebar:
 
 Foyer is a ticketing app for Shopify that lets venues sell timed-entry and event tickets directly from their online store. Customers choose a date and entry time on the product page, and you manage capacity and attendance from within Shopify.
 
-For more detail go to Create ticket
-
-import { LinkCard } from '@astrojs/starlight/components';
-
-<LinkCard
-  title="Create your tickets"
-  href="/create-tickets/"
-  description="Learn how to create your ticket types"
-/>
+For more detail go to Create tickets [Create tickets](++[https://docs.astro.build/en/concepts/islands/](https://docs.astro.build/en/concepts/islands/)++).
 
 ### Step 1 eg. Create the product
 
