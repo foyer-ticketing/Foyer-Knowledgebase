@@ -5,13 +5,11 @@ sidebar:
   order: 200
 ---
 Foyer uses Shopify metafields to add extra information and copy to your ticket products. They control things like ticket descriptions, Gift Aid, donation messages, upsell suggestions and discount banners.
-
 ## Where to find them
 
 Metafields are edited in the **Metafields** block in Shopify admin. All Foyer metafields start with "Foyer -", so you can spot them easily in the list.
 
 See Shopify's guide on [Metafields](https://help.shopify.com/en/manual/custom-data/metafields).
-
 ## Product and variant metafields
 
 Metafields exist at two levels.
