@@ -2,7 +2,7 @@
 title: Metafields
 description: How Foyer uses Shopify metafields to customise your tickets.
 sidebar:
-  order: 1
+  order: 200
 ---
 Foyer uses Shopify metafields to add extra information and copy to your ticket products. They control things like ticket descriptions, Gift Aid, donation messages, upsell suggestions and discount banners.
 
