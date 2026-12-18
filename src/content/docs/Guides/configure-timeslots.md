@@ -4,7 +4,7 @@ description: Configuring timeslots in the Foyer app
 sidebar:
   order: 120
 ---
-## Configure your product in Foyer
+## Set up your tickets in Foyer app
 
 Once you have saved your product in Shopify, navigate to the **Foyer Ticketing** app from the **Apps** section in the left-hand menu.
 
