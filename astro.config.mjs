@@ -17,6 +17,11 @@ export default defineConfig({
 				replacesTitle: true,
 			},
 			customCss: ['./src/styles/steps.css'],
+			sidebar: [
+				{ label: 'Start Here', autogenerate: { directory: 'Start Here' } },
+				{ label: 'Guides', autogenerate: { directory: 'Guides' } },
+				{ label: 'Ticket settings', autogenerate: { directory: 'ticket-settings' } },
+			]
 		}),
 	],
 });
