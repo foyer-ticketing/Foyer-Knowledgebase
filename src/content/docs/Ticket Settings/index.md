@@ -13,25 +13,21 @@ Metafields are edited in the **Metafields** block in Shopify admin. They exist a
 - **Product metafields** apply to the whole ticket product, for example the donation ask or the upsell message.
 - **Variant metafields** apply to an individual ticket type, such as Adult or Concession, for example the ticket description or Gift Aid eligibility.
 
+See Shopify's guide on [Metafields](https://help.shopify.com/en/manual/custom-data/metafields).
+
 All Foyer metafields are named starting with "Foyer -", so you can spot them easily in the list.
 
 ![Screenshot of product metafields](<../../../assets/product metafields.png>)
 
-See Shopify's guide on [Metafields](https://help.shopify.com/en/manual/custom-data/metafields).
-
 Once you have created your ticket variants, you can add further detail to each variant in the Metafields block.   
-
-:::note  
-The instructions here cover the metafields relevant to setting up your tickets. The remaining metafields are reserved for app administration and are configured internally for higher-tier plans.  
-:::
 
 ![Screenshot of ticket metafields”](../../../assets/ticket_metafields.png)
 
 ## What you need to set up
 
+:::note  
 Most metafields are optional. You only need the ones for the features you want to use. The fields covered in this section are the ones relevant to setting up your tickets. The remaining metafields are used for app administration and are configured internally for higher-tier plans.
-
-New to metafields? See Shopify's guide to metafields.
+:::
 
 ## All Foyer metafields
 
