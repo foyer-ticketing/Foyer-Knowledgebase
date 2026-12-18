@@ -1,13 +1,42 @@
 ---
-title: Foyer Guide
-description: How to set up and run ticketing and memberships with Foyer.
+title: Foyer Ticketing Guide
+description: How to set up and run timed-entry and event tickets in Shopify with Foyer Ticketing.
 template: splash
 sidebar:
   hidden: true
 hero:
-  tagline: How to set up and run ticketing and memberships with Foyer.
+  tagline: How to set up and run timed-entry and event tickets in Shopify with Foyer Ticketing.
   actions:
-    - text: Start here
-      link: /general-admission-setup/
+    - text: Getting started
+      link: /start-here/getting-started/
       icon: right-arrow
 ---
+
+import { CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Sections
+
+<CardGrid>
+	<LinkCard
+		title="Start Here"
+		description="What you need before you begin, and a quick setup from product to first timeslot."
+		href="/start-here/getting-started/"
+	/>
+	<LinkCard
+		title="Guides"
+		description="Step-by-step setup: product template, ticket products, inventory and shipping."
+		href="/guides/how-to-set-up-a-product-template-with-foyer-ticket-selector/"
+	/>
+	<LinkCard
+		title="Ticket Settings"
+		description="The Shopify metafields that control ticket descriptions, Gift Aid, donation messages, upsells and discounts."
+		href="/ticket-settings/"
+	/>
+</CardGrid>
+
+## Popular
+
+- [Creating a recurring event](/event-type-creating-a-recurring-event/)
+- [Creating a one-off event](/event-type-creating-a-one-off-event/)
+- [Capacity management](/capacity-management/)
+- [With/without donation view](/withwithout-donation-view-optional/)
