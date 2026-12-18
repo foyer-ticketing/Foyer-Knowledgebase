@@ -3,8 +3,6 @@ title: Start here
 sidebar:
   order: 1
 ---
-## Overview
-
 Foyer is a ticketing app for Shopify that lets venues sell timed-entry and event tickets directly from their online store. Customers choose a date and entry time on the product page, and you manage capacity and attendance from within Shopify.
 
 Before you start, you'll need:
@@ -52,7 +50,7 @@ ADD LINKS [Links](/docs/nodes)
 - Discounts
 - Gift Aid Heading and Text
 
-*Then add the notes: The Gift Aid heading and text require Giftaidable to be set in step 2 and Discounts also need a matching discount created in Shopify Admin.
+\*Then add the notes: The Gift Aid heading and text require Giftaidable to be set in step 2 and Discounts also need a matching discount created in Shopify Admin.
 
 ### Add entry timeslots in Foyer.
 
