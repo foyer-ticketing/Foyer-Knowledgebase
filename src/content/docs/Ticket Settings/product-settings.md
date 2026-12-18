@@ -23,7 +23,7 @@ If you offer ticket options with or without a donation, you can add a message in
 - Use the **Foyer - Discount Icon** and **Foyer - Discount Message** fields to customise the icon and text shown in your discount banner.
 - Use the **Foyer - Discount Type** field to specify the discount amount.
 
-![Screenshot of discount message](../../assets/product_metafield_discount.png)
+![Screenshot of discount message](../../../assets/product_metafield_discount.png)
 
 :::note
 These metafields only control the discount information displayed to customers. To apply the discount at checkout, you must also create a corresponding discount in Shopify Admin > Discounts. Foyer does not create or apply Shopify discounts automatically.
@@ -47,7 +47,7 @@ If all of your ticket variants are eligible for Gift Aid then fill in the **Foye
 Gift Aid eligible tickets need to be enabled in the ticket variants metafield when setting up your tickets.
 :::
 
-![Screenshot of Gift Aid message](../../assets/product_metafield_gift_aid.png)
+![Screenshot of Gift Aid message](../../../assets/product_metafield_gift_aid.png)
 
 
 
