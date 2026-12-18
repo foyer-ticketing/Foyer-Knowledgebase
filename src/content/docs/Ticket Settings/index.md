@@ -1,5 +1,5 @@
 ---
-title: Index
+title: Metafields
 description: How Foyer uses Shopify metafields to customise your tickets.
 sidebar:
   order: 1
