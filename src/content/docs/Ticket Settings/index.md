@@ -17,13 +17,11 @@ See Shopify's guide on [Metafields](https://help.shopify.com/en/manual/custom-da
 
 All Foyer metafields are named starting with "Foyer -", so you can spot them easily in the list.
 
-![Screenshot of product metafields](<../../../assets/product metafields.png>)
+![Screenshot of product metafields](../../../assets/product%20metafields.png)
 
 Once you have created your ticket variants, you can add further detail to each variant in the Metafields block.   
 
 ![Screenshot of ticket metafields”](../../../assets/ticket_metafields.png)
-
-## What you need to set up
 
 :::note  
 Most metafields are optional. You only need the ones for the features you want to use. The fields covered in this section are the ones relevant to setting up your tickets. The remaining metafields are used for app administration and are configured internally for higher-tier plans.
