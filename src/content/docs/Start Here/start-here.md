@@ -1,5 +1,6 @@
 ---
-title: Start here
+title: Getting started
+description: A quickstart guide.
 sidebar:
   order: 1
 ---
