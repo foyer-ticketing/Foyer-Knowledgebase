@@ -1,5 +1,5 @@
 ---
-title: How to set up a product template with Foyer ticket selector2
+title: How to set up a product template with Foyer ticket selector
 description: Setting up general admission events in Foyer
 sidebar:
   order: 2
