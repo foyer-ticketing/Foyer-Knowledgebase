@@ -2,7 +2,7 @@
 title: How to set up a product template with Foyer ticket selector
 description: Setting up general admission events in Foyer
 sidebar:
-  order: 2
+  order: 100
 ---
 ## Set up a product template with the Foyer ticket selector
 
