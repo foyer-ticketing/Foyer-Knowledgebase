@@ -16,11 +16,11 @@ See Shopify's guide on [Metafields](https://help.shopify.com/en/manual/custom-da
 
 Metafields exist at two levels.
 
-**Product metafields** apply to the whole ticket product, for example the donation ask or the upsell message.
+### Product metafields apply to the whole ticket product, for example the donation ask or the upsell message.
 
 ![Screenshot of product metafields](../../../assets/product%20metafields.png)
 
-**Variant metafields** apply to a single ticket type, like Adult or Concession. Use them for details that differ between tickets, such as the ticket description or Gift Aid eligibility.
+### Variant metafields apply to a single ticket type, like Adult or Concession. Use them for details that differ between tickets, such as the ticket description or Gift Aid eligibility.
 
 ![Screenshot of ticket metafields](../../../assets/ticket_metafields.png)
 
