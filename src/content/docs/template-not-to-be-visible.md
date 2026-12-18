@@ -2,7 +2,7 @@
 title: Template
 description: To use as guide for documentation
 sidebar:
-  order: 1
+  order: 900
 ---
 ## Quickstart
 
