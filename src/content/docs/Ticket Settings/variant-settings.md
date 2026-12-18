@@ -1,5 +1,5 @@
 ---
-title: Variant Settings
+title: Variant settings
 sidebar:
   order: 240
 ---
