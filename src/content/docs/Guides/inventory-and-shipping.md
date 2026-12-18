@@ -1,7 +1,7 @@
 ---
 title: Inventory and shipping
 sidebar:
-  order: 10
+  order: 110
 ---
 In the **Inventory block**, toggle to **Inventory not tracked**.
 
