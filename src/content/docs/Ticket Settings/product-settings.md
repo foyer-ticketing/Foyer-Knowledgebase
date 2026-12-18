@@ -1,5 +1,5 @@
 ---
-title: Product Settings
+title: Product settings
 sidebar:
   order: 210
 ---
