@@ -18,11 +18,11 @@ See Shopify’s guide on [**Adding and updating products**](https://help.shopify
 
 2. Set your **Theme template** to **foyer-product**
 
-![Screenshot of the Foyer product tag](../../assets/foyer-product-tag.png)
+![Screenshot of the Foyer product tag](../../../assets/foyer-product-tag.png)
 
 3. Tag your new product with **foyer-ticket**
 
-![Screenshot of the Foyer ticket tag](../../assets/foyer-ticket-tag.png)
+![Screenshot of the Foyer ticket tag](../../../assets/foyer-ticket-tag.png)
 
 4. The **Foyer Order** tag must then be added to the order for it to be recognised as a Foyer ticket order and appear on the Timeslot page in the app.
 5. The **Foyer Order** tag can be added to orders manually, or automatically using Shopify Flow.
@@ -39,5 +39,5 @@ Orders must be tagged **foyer order** to appear on the timeslot page. Set this u
 
 See Shopify's guide on [**Variants**](https://help.shopify.com/en/manual/products/variants).
 
-![Screenshot of the Variants block](../../assets/variants.png)
+![Screenshot of the Variants block](../../../assets/variants.png)
 ::::
