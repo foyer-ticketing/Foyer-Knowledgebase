@@ -20,7 +20,7 @@ Metafields exist at two levels.
 
 ![Screenshot of product metafields](../../../assets/product%20metafields.png)
 
-**Variant metafields** apply to an individual ticket type, such as Adult or Concession, for example the ticket description or Gift Aid eligibility.
+**Variant metafields** apply to a single ticket type, like Adult or Concession. Use them for details that differ between tickets, such as the ticket description or Gift Aid eligibility.
 
 ![Screenshot of ticket metafields](../../../assets/ticket_metafields.png)
 
