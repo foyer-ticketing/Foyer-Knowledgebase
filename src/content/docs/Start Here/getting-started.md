@@ -21,7 +21,7 @@ In Shopify, add a new product for your tickets. Set the theme template to foyer-
 See:
 ADD LINKS [Links](/docs/nodes)
 
-- How to set up a product template with Foyer ticket  
+- [How to set up a product template with Foyer ticket](https://guide.foyerticketing.xyz/guides/how-to-set-up-a-product-template-with-foyer-ticket-selector/)  
 - Create your ticket product in Shopify inc tags
 - Inventory and shipping section
 
