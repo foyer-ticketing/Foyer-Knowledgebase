@@ -4,7 +4,7 @@ description: Creating Foyer tickets in Shopify
 sidebar:
   order: 105
 ---
-## Part 1: Create your ticket product in Shopify
+## Create your product in Shopify
 
 Before configuring your event type and timeslots in Foyer, you’ll need to create your ticketed product in Shopify.
 
@@ -35,12 +35,14 @@ Type the **foyer-ticket** and **foyer-single-event** tags in manually on your fi
 Orders must be tagged **foyer order** to appear on the timeslot page. Set this up in Shopify Flow: New order Tag → tag is equal to **foyer-ticket** → add **foyer order** tag.
 :::
 
-6. Add your **ticket types** as product **variants** of your new product. For example, you might create variants for Adults, Under 18s, and Concession tickets.
+## Create your ticket types
+
+Add your **ticket types** as product **variants** of your new product. For example, you might create variants for Adults, Under 18s, and Concession tickets.
 
 See Shopify's guide on [**Variants**](https://help.shopify.com/en/manual/products/variants).
 
 ![Screenshot of the Variants block](../../../assets/variants.png)
-::::
+
 
 ## With/without donation view
 
