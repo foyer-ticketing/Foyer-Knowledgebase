@@ -19,10 +19,9 @@ Before you start, you'll need:
 In Shopify, add a new product for your tickets. Set the theme template to foyer-product and tag the product foyer-ticket to connect it to Foyer.
 
 See:
-ADD LINKS [Links](/docs/nodes)
 
 - [How to set up a product template with Foyer ticket](https://guide.foyerticketing.xyz/guides/how-to-set-up-a-product-template-with-foyer-ticket-selector/)  
-- Create your ticket product in Shopify inc tags
+- [Create your ticket product in Shopify](https://guide.foyerticketing.xyz/guides/create-tickets/)
 - [Inventory and shipping section](https://guide.foyerticketing.xyz/guides/inventory-and-shipping/)
 
 ### Add ticket types as variants, and set their variant metafields.
@@ -36,7 +35,7 @@ See:
 - Ticket variants (this bit includes a link to Shopify’s Variants)
 - [Ticket descriptions](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#ticket-description)
 - [Gift Aid](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#gift-aid)
-- [With/without donation view](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#withwithout-donation-view)(add the note that this requires the Gift Aid product metafields to be set)
+- [With/without donation view](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#withwithout-donation-view) (add the note that this requires the Gift Aid product metafields to be set)
 
 ### Set product metafields(optional).
 
