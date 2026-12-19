@@ -34,6 +34,7 @@ Type the **foyer-ticket** and **foyer-single-event** tags in manually on your fi
 :::note
 Orders must be tagged **foyer order** to appear on the timeslot page. Set this up in Shopify Flow: New order Tag → tag is equal to **foyer-ticket** → add **foyer order** tag.
 :::
+::::
 
 ## Create your ticket types
 
