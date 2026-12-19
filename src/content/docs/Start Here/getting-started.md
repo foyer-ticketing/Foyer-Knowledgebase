@@ -35,7 +35,7 @@ See:
 - Ticket variants (this bit includes a link to Shopify’s Variants)
 - [Ticket descriptions](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#ticket-description)
 - [Gift Aid](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#gift-aid)
-- [With/without donation view](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#withwithout-donation-view) (add the note that this requires the Gift Aid product metafields to be set)
+- [With/without donation view](https://guide.foyerticketing.xyz/guides/create-tickets/#withwithout-donation-view)
 
 ### Set product metafields(optional).
 
