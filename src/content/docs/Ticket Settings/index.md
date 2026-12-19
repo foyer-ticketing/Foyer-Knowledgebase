@@ -28,6 +28,10 @@ Metafields exist at two levels.
 Most metafields are optional. You only need the ones for the features you want to use. The fields covered in this section are the ones relevant to setting up your tickets. The remaining metafields are used for app administration and are configured internally for higher-tier plans.
 :::
 
+## How to set up metafields in Shopify Admin
+
+ADD SCREENSHOTS
+
 ## All Foyer metafields
 
 |  |  |  |
