@@ -26,6 +26,7 @@ See Shopify’s guide on [**Adding and updating products**](https://help.shopify
 
 4. The **Foyer Order** tag must then be added to the order for it to be recognised as a Foyer ticket order and appear on the Timeslot page in the app.
 5. The **Foyer Order** tag can be added to orders manually, or automatically using Shopify Flow.
+
 ::::
 
 :::note
