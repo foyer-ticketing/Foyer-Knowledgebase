@@ -15,7 +15,7 @@ If you offer ticket options with or without a donation, you can add a message in
 - Use the **Foyer - Upsell Heading** and **Foyer - Upsell Text fields** to customise the text shown with your suggested item.
 - Upload your product image to the **Foyer - Upsell Product** field. This is required for your upsell suggestion to display.
 
-![Screenshot of tote bag upsell](<../../../assets/product_metafield_upsell_tote bag.png>)
+![Screenshot of tote bag upsell](../../../assets/product_metafield_upsell_tote%20bag.png)
 
 ## Discounts
 
@@ -26,7 +26,7 @@ If you offer ticket options with or without a donation, you can add a message in
 ![Screenshot of discount message](../../../assets/product_metafield_discount.png)
 
 :::note
-These metafields only control the discount information displayed to customers. To apply the discount at checkout, you must also create a corresponding discount in Shopify Admin > Discounts. Foyer does not create or apply Shopify discounts automatically.
+These metafields only control the discount information displayed to customers. To apply the discount at checkout, you must also create a corresponding discount in Shopify Admin &gt; Discounts. Foyer does not create or apply Shopify discounts automatically.
 :::
 
 - In your Shopify admin go to Discounts in the side menu and select Create discount.
@@ -34,8 +34,7 @@ These metafields only control the discount information displayed to customers. T
 - Configure your discount settings and select which product/s this should apply to.
 - When you have completed all your discount settings click to save.
 
-See Shopify's guide on **[Amount off discounts](https://help.shopify.com/en/manual/discounts/discount-types/percentage-fixed-amount)**.
-
+See Shopify's guide on [**Amount off discounts**](https://help.shopify.com/en/manual/discounts/discount-types/percentage-fixed-amount).
 
 ![Screenshot of shopify discount setup](../../../assets/product_metafield_create_shopifydiscount.png)
 
@@ -44,10 +43,9 @@ See Shopify's guide on **[Amount off discounts](https://help.shopify.com/en/manu
 If all of your ticket variants are eligible for Gift Aid then fill in the **Foyer - Gift Aid Heading** and **Foyer - Gift Aid Text** fields to customise the Gift Aid message shown to customers.
 
 :::note
-Gift Aid eligible tickets need to be enabled in the ticket variants metafield when setting up your tickets.
+
+Gift Aid eligible tickets need to be enabled in the [ticket variants metafield](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#gift-aid).
+
 :::
 
 ![Screenshot of Gift Aid message](../../../assets/product_metafield_gift_aid.png)
-
-
-
