@@ -32,7 +32,7 @@ Add each ticket type (for example Adult, Under 18s, Concession) as a variant of 
 
 See:
 
-- Ticket variants (this bit includes a link to Shopify’s Variants)
+- [Ticket variants](https://guide.foyerticketing.xyz/guides/create-tickets/#create-your-ticket-types)
 - [Ticket descriptions](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#ticket-description)
 - [Gift Aid](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#gift-aid)
 - [With/without donation view](https://guide.foyerticketing.xyz/guides/create-tickets/#withwithout-donation-view)
