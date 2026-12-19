@@ -46,6 +46,10 @@ See Shopify's guide on [**Variants**](https://help.shopify.com/en/manual/product
 
 You can present your ticket options in a toggle view, allowing customers to choose between prices with or without donations. This makes it easier for them to select their preferred pricing option.
 
+:::note
+This view will only work if the Gift Aid product metafields have been set up.
+:::
+
 ![Screenshot of with and without donations tabs”](../../../assets/with_without_donation_tabs.png)
 
 To set this up:
