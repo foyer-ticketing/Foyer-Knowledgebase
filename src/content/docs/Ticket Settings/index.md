@@ -30,6 +30,26 @@ Most metafields are optional. You only need the ones for the features you want t
 
 ## How to set up metafields in Shopify Admin
 
+:::steps
+
+1. In your Shopify admin, go to **Settings > Metafields and metaobjects** (this may appear as **Custom data**).
+2. Choose **Products** or **Variants**, depending on which table the metafield is in.
+3. Click **Add definition**.
+4. In **Name**, enter the name exactly as shown in the table, for example `Foyer - Ticket Description`.
+5. Edit **Namespace and key** so it matches the table exactly, for example `custom.description`. Shopify fills this in automatically, so replace the whole value.
+6. Select the type shown in the table, for example **Single line text**.
+7. Check the key again, then click **Save**.
+
+:::
+
+:::caution
+You only get one chance to set the namespace and key. Once the definition is saved, they can't be edited.
+:::
+
+### Adding a value
+
+Open the product or variant, find the **Metafields** section, fill in the field and click **Save**.
+
 ADD SCREENSHOTS
 
 ## Metafield reference
