@@ -37,7 +37,7 @@ See:
 - [Gift Aid](https://guide.foyerticketing.xyz/ticket-settings/variant-settings/#gift-aid)
 - [With/without donation view](https://guide.foyerticketing.xyz/guides/create-tickets/#withwithout-donation-view)
 
-### Set product metafields(optional).
+### Set product metafields (optional)
 
 Product metafields add extras to the ticket selector: a donation ask message, an upsell suggestion, a discount banner, a cap on tickets per order, and your Gift Aid wording. Foyer also has further metafields for more advanced setups. These are optional and covered in Advanced setup.
 
@@ -50,12 +50,12 @@ See:
 
 \*Then add the notes: The Gift Aid heading and text require Giftaidable to be set in step 2 and Discounts also need a matching discount created in Shopify Admin.
 
-### Add entry timeslots in Foyer.
+### Add entry timeslots in Foyer
 
 Open the Foyer app and find your product under Events requiring entry timeslots. Choose Add entry timeslots, then pick the event type. Use Recurring for ongoing opening hours, with one timeslot, multiple timed entries, or closed days. Use One-off for a single event with its own capacity and timings. Save to create your timeslots, and customers can then choose a date and time at checkout.
 
 See:
 
-- [Find your product in Foyer]()
+- Find your product in Foyer
 - [Creating a recurring event](https://guide.foyerticketing.xyz/guides/configure-timeslots/#creating-a-recurring-event)
 - [Creating a one-off event](https://guide.foyerticketing.xyz/guides/configure-timeslots/#creating-a-one-off-event)
