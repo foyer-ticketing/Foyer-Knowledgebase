@@ -32,29 +32,40 @@ Most metafields are optional. You only need the ones for the features you want t
 
 ADD SCREENSHOTS
 
-## All Foyer metafields
+## Metafield reference
 
-|  |  |  |
-| ------------------------------------- | -------------------- | ------------------------------------------------------------------------------------- |
-| **Variant metafield definitions** |  |  |
-| **Foyer - SOR Commission Percentage** | **Single line text** | **Sale-or-return commission %. Overrides the product value.** |
-| **Foyer - Xero Tax Rate** | **Single line text** | **Exact Xero tax rate NAME. Overrides the product value.** |
-| **Foyer - Xero Account Code** | **Single line text** | **Xero nominal. Overrides the product value. Foyer reads the leading 4 digits only.** |
-| **Foyer - Membership Type** | **Single line text** |  |
-| **Foyer - Product Type** | **Single line text** |  |
-| **Foyer - Membership Card** | **True or false** |  |
-| **Foyer - Ticket Description** | **Single line text** |  |
-| **Foyer - Giftaidable** | **True or false** |  |
-| **Product metafield definitions** |  |  |
-| **Foyer - Max Tickets** | **#Integer** |  |
-| **Foyer - Membership Type** | **Single line text** |  |
-| **Foyer - Donation Ask** | **Single line text** |  |
-| **Foyer - Upsell Heading** | **Single line text** |  |
-| **Foyer - Upsell Text** | **Multi-line text** |  |
-| **Foyer - Upsell Product** | **Product** |  |
-| **Foyer - Discount Icon** | **Single line text** |  |
-| **Foyer - Discount Message** | **Single line text** |  |
-| **Foyer - Discount Type** | **Single line text** |  |
-| **Foyer - Gift Aid Heading** | **Single line text** |  |
-| **Foyer - Gift Aid Text** | **Multi-line text** |  |
-| **Foyer - Product Type** | **Single line text** |  |
+### Product metafields
+
+| **Name** | **Key** | **Type** | **Description** |
+| --- | --- | --- | --- |
+| Foyer - Ticket Note | foyer.ticket\_note | Multi-line text | Shown in the ticket email under the event's date, and in the calendar entry. Plain text. Leave blank for no note. |
+| Foyer - SOR Commission Percentage | foyer.sor\_commission\_pct | Single line text | Sale-or-return commission %. Must pair with the matching T10/T11/T12 rate. |
+| Foyer - Xero Tax Rate | foyer.xero\_tax\_type | Single line text | Exact Xero tax rate NAME. Resolved against the client's own org. |
+| Foyer - Xero Account Code | foyer.xero\_account\_code | Single line text | Xero nominal. Foyer reads the leading 4 digits only. |
+| Foyer - Max Tickets | foyer.max\_tickets | #Integer |  |
+| Foyer - Membership Type | foyer.beacon\_membership\_type | Single line text |  |
+| Foyer - Donation Ask | custom.donation\_ask | Single line text |  |
+| Foyer - Upsell Heading | custom.upsell\_heading | Single line text |  |
+| Foyer - Upsell Text | custom.upsell\_text | Multi-line text |  |
+| Foyer - Upsell Product | custom.upsell\_product | Product |  |
+| Foyer - Discount Icon | custom.foyer\_discount\_icon | Single line text |  |
+| Foyer - Discount Message | custom.foyer\_discount\_message | Single line text |  |
+| Foyer - Discount Type | custom.foyer\_discount\_type | Single line text |  |
+| Foyer - Gift Aid Heading | custom.gift\_aid\_heading | Single line text |  |
+| Foyer - Gift Aid Text | custom.gift\_aid\_text | Multi-line text |  |
+| Foyer - Product Type | foyer.product\_type | Single line text |  |
+| Foyer - Xero Tracking Category | foyer.xero\_tracking\_category | Single line text | The Xero tracking option for this product's sales, exactly as it's named in Xero. Leave blank to use the tracking set in Foyer Admin's Settings under Xero. |
+
+### Variant metafields
+
+| **Name** | **Key** | **Type** | **Description** |
+| --- | --- | --- | --- |
+| Foyer - Direct Debit Price | foyer.dd\_price | True or false | True if this variant is the reduced price for members who will pay by Direct Debit. A till sale of it adds the set-up line to the Welcome email. |
+| Foyer - SOR Commission Percentage | foyer.sor\_commission\_pct | Single line text | Sale-or-return commission %. Overrides the product value. |
+| Foyer - Xero Tax Rate | foyer.xero\_tax\_type | Single line text | Exact Xero tax rate NAME. Overrides the product value. |
+| Foyer - Xero Account Code | foyer.xero\_account\_code | Single line text | Xero nominal. Overrides the product value. Foyer reads the leading 4 digits only. |
+| Foyer - Membership Type | foyer.beacon\_membership\_type | Single line text |  |
+| Foyer - Product Type | foyer.product\_type | Single line text |  |
+| Foyer - Membership Card | foyer.issues\_card | True or false |  |
+| Foyer - Ticket Description | custom.description | Single line text |  |
+| Foyer - Giftaidable | foyer.giftaidable | True or false |  |
