@@ -36,7 +36,7 @@ ADD SCREENSHOTS
 
 ### Product metafields
 
-| **Name** | **Key** | **Type** | **Description** |
+| Name | Key | Type | Description |
 | --- | --- | --- | --- |
 | Foyer - Ticket Note | foyer.ticket\_note | Multi-line text | Shown in the ticket email under the event's date, and in the calendar entry. Plain text. Leave blank for no note. |
 | Foyer - SOR Commission Percentage | foyer.sor\_commission\_pct | Single line text | Sale-or-return commission %. Must pair with the matching T10/T11/T12 rate. |
@@ -58,7 +58,7 @@ ADD SCREENSHOTS
 
 ### Variant metafields
 
-| **Name** | **Key** | **Type** | **Description** |
+| Name | Key | Type | Description |
 | --- | --- | --- | --- |
 | Foyer - Direct Debit Price | foyer.dd\_price | True or false | True if this variant is the reduced price for members who will pay by Direct Debit. A till sale of it adds the set-up line to the Welcome email. |
 | Foyer - SOR Commission Percentage | foyer.sor\_commission\_pct | Single line text | Sale-or-return commission %. Overrides the product value. |
