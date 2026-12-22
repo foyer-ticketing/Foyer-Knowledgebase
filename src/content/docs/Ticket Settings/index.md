@@ -40,6 +40,8 @@ Most metafields are optional. You only need the ones for the features you want t
 6. Select the type shown in the table, for example **Single line text**.
 7. Check the key again, then click **Save**.
 
+ADD SCREENSHOT HERE
+
 For more detail, see Shopify's guide to [creating custom metafield definitions](https://help.shopify.com/manual/metafields/metafield-definitions/creating-custom-metafield-definitions).
 
 :::
@@ -48,11 +50,9 @@ For more detail, see Shopify's guide to [creating custom metafield definitions](
 You only get one chance to set the namespace and key. Once the definition is saved, they can't be edited.
 :::
 
-### Adding a value
+### How Foyer uses them
 
-Open the product or variant, find the **Metafields** section, fill in the field and click **Save**.
-
-ADD SCREENSHOTS
+ADD LINE ABOUT HOW METAFIELDS ARE USED BY FOYER ?
 
 ## Metafield reference
 
