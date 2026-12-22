@@ -37,6 +37,13 @@ Type the **foyer-ticket** and **foyer-single-event** tags in manually on your fi
 Orders must be tagged **foyer order** to appear on the timeslot page. Set this up in Shopify Flow: New order Tag → tag is equal to **foyer-ticket** → add **foyer order** tag.
 :::
 
+## Inventory and shipping
+
+In the **Inventory block**, toggle to **Inventory not tracked**.
+
+In the **Shipping block**, toggle to **Not a physical product**.
+
+![Screenshot of setting up Inventory and Shipping block](../../../assets/inventory_shipping.png)
 
 ## Create your ticket types
 
